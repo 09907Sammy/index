@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title> Tanachai Khongthalaeng</title>
+<link rel="icon" type="image/png" href="https://uploads.onecompiler.io/44u9z38bf/1783223108950/hhp.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+header {
+  background-color: #00FF7F;
+  padding: 30px;
+  text-align: center;
+  font-size: 35px;
+  color: white;
+}
+
+
+section {
+  display: flex;
+}
+
+
+nav {
+  flex: 1;
+  background: 	#1E90FF;
+  padding: 20px;
+}
+
+nav ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+nav li {
+  margin-bottom: 10px;
+}
+
+nav a {
+  color: #4B0082;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+
+article {
+  flex: 3;
+  background-color: 	#AFEEEE;
+  padding: 20px;
+}
+
+
+footer {
+  background-color:	#DAA520;
+  padding: 10px;
+  text-align: center;
+  color: white;
+}
+
+
+@media (max-width:600px) {
+  section {
+    flex-direction: column;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h2>
+<span style='font-size:60px;'>&#128096;</span>
+  My friends 
+<span style='font-size:60px;'>&#128096;</span>  
+  </h2>
+</header>
+
+<section>
+
+<nav>
+  <ul>
+    <li><a href="#" onclick="Sammy(); return false;">Sammy</a></li>
+    <li><a href="#" onclick="Myfriend1(); return false;">Mark</a></li>
+    <li><a href="#" onclick="Myfriend2(); return false;">chok</a></li>
+    <li><a href="#" onclick="Myfriend3(); return false;">Kin</a></li>
+  </ul>
+</nav>
+
+<article>
+    <h1 id="title">Sammy<span style='font-size:50px;'>&#129650;</span></h1>
+
+   <img id="friendImage"
+         src="https://uploads.onecompiler.io/44u9z38bf/1783223259640/ghh.jpg"
+         alt="+++Friend"
+         width="400"
+         height="300">
+
+    <p id="text1">
+        Tanachai Khongthalaeng
+
+ 
+
+ <aside>
+            
+    <p id="text2">
+         ถึงจะมาหก แต่พี่ต่อให้หมดไอ่น้อง&#129650&#129650 
+    </p>
+
+    </aside>
+</article>
+
+</section>
+
+<footer>
+<p style="font-size:30px">
+    &#129370;
+    &#129370;
+    &#129370;
+    &#129370;
+</p>
+</footer>
+
+<script>
+
+function Sammy() {
+
+document.getElementById("title").innerHTML = "Sammy<span style='font-size:50px;'>&#129650;</span>";
+
+document.getElementById("friendImage").src =
+"https://uploads.onecompiler.io/44u9z38bf/1783223259640/ghh.jpg";
+
+document.getElementById("friendImage").width = 400;
+document.getElementById("friendImage").height = 300;
+
+document.getElementById("text1").innerHTML =
+"Tanachai Khongthalaeng";
+
+document.getElementById("text2").innerHTML =
+" ถึงจะมาหก แต่พี่ต่อให้หมดไอ่น้อง&#129650&#129650 ";
+
+}
+    
+function Myfriend1() {
+
+document.getElementById("title").innerHTML = "Supasek Pholkhayan<span style='font-size:50px;'>&#127760&#127760;</span>";
+
+document.getElementById("friendImage").width = 300;
+document.getElementById("friendImage").height = 400;
+
+document.getElementById("friendImage").src =
+"https://uploads.onecompiler.io/44u9z38bf/1783223044947/ko.jpg";
+
+document.getElementById("text1").innerHTML =
+ "อย่าเอ็ดกาก" ;
+
+document.getElementById("text2").innerHTML =
+" ถึงพี่จะพูด เอ็ดกาก แต่พี่ดิสไม่กากกว่าผู้ใด ";
+
+
+
+}
+
+function Myfriend2() {
+
+document.getElementById("title").innerHTML = "suphachok Saengsit <span style='font-size:50px;'>&#127808;&#127808;</span>";
+
+document.getElementById("friendImage").src =
+"https://uploads.onecompiler.io/44u9z38bf/1783223217607/hhh.jpg";
+
+document.getElementById("friendImage").width = 300;
+document.getElementById("friendImage").height = 250;
+
+document.getElementById("text1").innerHTML =
+"ศุภโชค แสงสิทธิ์";
+
+document.getElementById("text2").innerHTML =
+"ศุภโศก<span style='font-size:30px;'>&#127934;</span>";
+
+}
+
+function Myfriend3() {
+
+document.getElementById("title").innerHTML = "Thaikharat Chikaeo<span style='font-size:50px;'>&#127920&#127920;</span>";
+
+document.getElementById("friendImage").src =
+"https://uploads.onecompiler.io/44u9z38bf/1783223076236/Kki.jpg";
+
+document.getElementById("friendImage").width = 300;
+document.getElementById("friendImage").height = 250;
+
+document.getElementById("text1").innerHTML =
+"ป๋าคิน";
+
+document.getElementById("text2").innerHTML =
+"แครี่ No.01<span style='font-size:20px;'>&#129351&#129351;</span>";
+
+}
+</script>
+
+</body>
+</html>
